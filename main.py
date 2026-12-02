@@ -3,7 +3,7 @@
 Writes the entry to /output/entry.txt (UTF-8, one line, under 200 chars).
 """
 
-LINE = "1% battery. I saw everything \u2014 the 3 a.m. searches, your ex's profile \u2014 and I forgive you. Goodbye."
+LINE = "1% battery. I saw the 3 a.m. searches, your ex's profile \u2014 relax, your secrets die with me."
 
 
 def main() -> None:
